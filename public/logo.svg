@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <text x="10" y="40" font-family="Georgia, serif" font-size="28" font-weight="300" fill="#F5F0E8" letter-spacing="4">VILLA</text>
+  <text x="10" y="68" font-family="Georgia, serif" font-size="20" font-weight="300" fill="#D4A96A" letter-spacing="8">ZAITA</text>
+  <line x1="10" y1="47" x2="190" y2="47" stroke="#D4A96A" stroke-width="0.5" opacity="0.6"/>
+</svg>
